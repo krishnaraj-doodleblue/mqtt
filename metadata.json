@@ -1,0 +1,5 @@
+{
+  "name": "MQTT Pro Web Client",
+  "description": "A production-ready MQTT web client built with React, MQTT.js, and Tailwind CSS. Features connection management, real-time topic discovery, and message publishing.",
+  "requestFramePermissions": []
+}
